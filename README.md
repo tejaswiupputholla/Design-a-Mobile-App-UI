@@ -20,8 +20,10 @@ The bottom navigation bar offers quick switching between main sections, ensuring
 Design Approach
 The wireframe emphasizes simplicity, consistency, and mobile responsiveness. By combining a clear product layout, strong visual hierarchy, and minimal interactions, the design ensures that users can explore and purchase furniture in a seamless manner.
 
-##Output:
+## Output:
 
 <img width="390" height="844" alt="Image" src="https://github.com/user-attachments/assets/2242c905-e993-4dc9-9a43-f973e87cac7f" />
+
 <img width="390" height="844" alt="Image" src="https://github.com/user-attachments/assets/10143bff-78c2-464c-9fe1-f856a03215c4" />
+
 <img width="390" height="844" alt="Image" src="https://github.com/user-attachments/assets/46fdd960-2c84-4511-a281-2eb510b96afa" />
